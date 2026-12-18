@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventKampus - Kegiatan Mahasiswa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">Event<span>Kampus.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#kegiatan">Kegiatan</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#pendaftaran">Pendaftaran</a></li>
+        </ul>
+
+        <a href="#pendaftaran" class="nav-button">Daftar Sekarang</a>
+    </nav>
+</header>
+
+<div id="eventModal" class="modal">
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <div id="modalContent"></div>
+
+        <button id="modalRegister" class="btn-primary">
+            Daftar Kegiatan
+        </button>
+
+    </div>
+</div>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">PLATFORM KEGIATAN MAHASISWA</span>
+
+            <h1>Temukan Kegiatan.<br>
+                <span>Ciptakan Pengalaman.</span>
+            </h1>
+
+            <p>
+                Jelajahi berbagai kegiatan kampus, seminar,
+                workshop, dan event mahasiswa.
+                Kembangkan potensi dan pengalamanmu bersama kami.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#kegiatan" class="btn-primary">Jelajahi Kegiatan</a>
+                <a href="#tentang" class="btn-outline">Pelajari Lebih Lanjut</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>20+</h3>
+                    <p>Kegiatan</p>
+                </div>
+                <div>
+                    <h3>500+</h3>
+                    <p>Mahasiswa</p>
+                </div>
+                <div>
+                    <h3>15+</h3>
+                    <p>Komunitas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=900"
+                 alt="Kegiatan mahasiswa di kampus">
+            <div class="image-label">
+                <strong>Explore Your Potential!</strong>
+                <span>Mulai pengalaman barumu.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="events section" id="kegiatan">
+        <div class="section-heading">
+            <span class="tagline">JANGAN LEWATKAN</span>
+            <h2>Kegiatan Terbaru</h2>
+            <p>Temukan kegiatan menarik dan daftarkan dirimu sekarang.</p>
+        </div>
+
+        <div class="event-filter">
+    <input type="text" id="searchEvent"
+           placeholder="Cari nama kegiatan...">
+
+    <select id="filterCategory">
+        <option value="">Semua Kategori</option>
+        <option value="Seminar">Seminar</option>
+        <option value="Workshop">Workshop</option>
+        <option value="Kompetisi">Kompetisi</option>
+    </select>
+
+    <button id="resetFilter" class="btn-primary">
+        Reset
+    </button>
+</div>
+
+<p id="eventCount"></p>
+
+<div class="event-list" id="eventList">
+    </section>
+
+    <section class="about section" id="tentang">
+        <div class="section-heading">
+            <span class="tagline">TENTANG KAMI</span>
+            <h2>Mengapa EventKampus?</h2>
+            <p>
+                EventKampus merupakan platform informasi dan
+                pendaftaran kegiatan mahasiswa yang memudahkan
+                mahasiswa menemukan berbagai aktivitas kampus.
+            </p>
+        </div>
+
+        <div class="about-grid">
+            <article class="about-card">
+                <h3>01. Informasi Mudah</h3>
+                <p>Temukan informasi kegiatan dalam satu platform.</p>
+            </article>
+
+            <article class="about-card">
+                <h3>02. Pendaftaran Praktis</h3>
+                <p>Daftar kegiatan dengan formulir online.</p>
+            </article>
+
+            <article class="about-card">
+                <h3>03. Pengalaman Baru</h3>
+                <p>Kembangkan kemampuan melalui kegiatan kampus.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="registration section" id="pendaftaran">
+        <div class="section-heading">
+            <span class="tagline">GABUNG SEKARANG</span>
+            <h2>Formulir Pendaftaran</h2>
+            <p>Isi data berikut untuk mengikuti kegiatan pilihanmu.</p>
+        </div>
+
+        <form id="registrationForm">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" placeholder="Masukkan nama lengkap">
+            </div>
+
+            <div class="form-group">
+                <label for="nim">NIM *</label>
+                <input type="text" id="nim" placeholder="Masukkan NIM">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" placeholder="Masukkan email">
+            </div>
+
+            <div class="form-group">
+                <label for="telepon">Nomor Telepon *</label>
+                <input type="tel" id="telepon" placeholder="08xxxxxxxxxx">
+            </div>
+
+            <div class="form-group">
+                <label for="pilihanKegiatan">Pilih Kegiatan *</label>
+                <select id="pilihanKegiatan">
+                    <option value="">-- Pilih Kegiatan --</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary submit-btn">
+                Kirim Pendaftaran
+            </button>
+
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <section class="participants section" id="peserta">
+        <div class="section-heading">
+            <span class="tagline">DATA PENDAFTAR</span>
+            <h2>Daftar Peserta</h2>
+            <p>Data mahasiswa yang sudah mendaftar kegiatan.</p>
+        </div>
+
+        <div id="participantList">
+            Belum ada peserta yang mendaftar.
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h2>Event<span>Kampus.</span></h2>
+    <p>Platform Informasi dan Pendaftaran Kegiatan Mahasiswa.</p>
+    <p>© 2026 EventKampus. All Rights Reserved.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

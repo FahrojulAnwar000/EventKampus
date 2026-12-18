@@ -1,0 +1,518 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #111b30;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span, footer span {
+    color: #f59e0b;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #f59e0b;
+}
+
+.nav-button, .btn-primary {
+    background: #f59e0b;
+    color: #111827;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 90px 8%;
+    min-height: 600px;
+    background: linear-gradient(120deg, #0b1120, #142644);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: #f59e0b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #f59e0b;
+}
+
+.hero-content > p {
+    color: #aab7ca;
+    line-height: 1.9;
+    max-width: 550px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    padding: 12px 22px;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 45px;
+}
+
+.hero-stats h3 {
+    color: #f59e0b;
+    font-size: 25px;
+}
+
+.hero-stats p {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: #111b30e8;
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-label span {
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.event-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.event-card, .about-card {
+    background: #16233a;
+    border: 1px solid #263650;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.event-card:hover, .about-card:hover {
+    transform: translateY(-7px);
+    border-color: #f59e0b;
+}
+
+.event-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.event-info {
+    padding: 22px;
+}
+
+.event-info h3 {
+    margin: 10px 0;
+}
+
+.event-info p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.event-info button {
+    margin-top: 18px;
+}
+
+.about {
+    background: #101a2d;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.about-card {
+    padding: 30px;
+}
+
+.about-card h3 {
+    color: #f59e0b;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #aab7ca;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.registration form {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: #16233a;
+    border-radius: 15px;
+    border: 1px solid #263650;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #3a4a63;
+    background: #0b1120;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: #f59e0b;
+}
+
+.submit-btn {
+    width: 100%;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+#participantList {
+    padding: 25px;
+    background: #16233a;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #070d19;
+    color: #94a3b8;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+@media (max-width: 850px) {
+    .hero {
+        flex-direction: column;
+        padding-top: 60px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .event-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .event-list, .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .registration form {
+        padding: 22px;
+    }
+}
+
+
+#participantList table {
+    min-width: 650px;
+    color: white;
+    font-size: 13px;
+}
+
+#participantList th {
+    background: #243550;
+    padding: 15px;
+    text-align: left;
+}
+
+#participantList td {
+    padding: 12px;
+}
+
+#participantList tr:hover {
+    background: #1e304c;
+}
+
+#toggleParticipants {
+    margin-bottom: 20px;
+}
+
+.event-filter {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.event-filter input,
+.event-filter select {
+    flex: 1;
+    min-width: 180px;
+    padding: 13px;
+    background: #16233a;
+    color: white;
+    border: 1px solid #3a4a63;
+    border-radius: 8px;
+    outline: none;
+}
+
+.event-filter input:focus,
+.event-filter select:focus {
+    border-color: #f59e0b;
+}
+
+#eventCount {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .event-filter {
+        flex-direction: column;
+    }
+
+    .event-filter input,
+    .event-filter select {
+        width: 100%;
+    }
+}
+
+/* DETAIL KEGIATAN MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: #16233a;
+    border: 1px solid #3a4a63;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 550px;
+    position: relative;
+    animation: modalShow 0.3s ease;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.modal-content h2 {
+    margin: 12px 0;
+}
+
+.modal-content p {
+    color: #aab7ca;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.modal-content .btn-primary {
+    margin-top: 10px;
+}
+
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Warna pencarian dan filter */
+.event-filter input,
+.event-filter select {
+    background: #16233a !important;
+    color: white !important;
+    border: 1px solid #3a4a63;
+}
