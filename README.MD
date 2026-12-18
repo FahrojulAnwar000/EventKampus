@@ -97,3 +97,7 @@ Tambahkan screenshot tabel peserta di sini.
 Project EventKampus dibuat sebagai penerapan materi Pemrograman Web 1 dalam membangun website interaktif yang dapat membantu penyampaian informasi dan pendaftaran kegiatan mahasiswa.
 
 Seluruh source code tersedia pada repository GitHub ini.
+
+## Video Demonstrasi
+
+Link video: https://drive.google.com/file/d/1-vSvVsN8qUqO0OVl4T-3cpevPmTsWtOY/view?usp=drive_link
